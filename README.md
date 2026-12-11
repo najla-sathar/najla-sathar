@@ -1,4 +1,4 @@
-# Hey, I'm Najla!
+# Hey, Najla this side!
 
 CSE student who enjoys building websites and applications, experimenting with ideas, and figuring out how things work.
 
@@ -21,9 +21,16 @@ CSE student who enjoys building websites and applications, experimenting with id
 
 ## Projects
 
-- **SMART CR** – A classroom management platform designed to make class representative tasks easier.
-- **QwikPress** – A college printing management system aimed at making the printing process quicker and more convenient.
-- **FLOODX-IT** – A flood prediction and disaster management project with an SOS system.
+### 1. [QWIKPRESS](https://github.com/najla-sathar/QWIKPRESS)
+A digital repro centre management system that simplifies campus printing through online document uploads, customised print orders and scheduled pickups.
+
+### 2. [SMART CR](https://github.com/najla-sathar/smartCR)
+A classroom management platform featuring attendance, assignments, announcements, timetables and more.
+
+### 3. [FLOODX-IT](https://github.com/najla-sathar/flood-prediction-sos-system)
+A flood prediction and disaster management project with an SOS system.
+
+
 
 ## Find Me
 
